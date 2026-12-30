@@ -1,106 +1,109 @@
-::: {align="center"}
+
+<div align="center">
+
 # `nbyhq`
 
-### SOFTWARE ENGINEERING · WEB DEVELOPMENT · SYSTEMS
+### SOFTWARE ENGINEERING · WEB DEVELOPMENT
 
-```{=html}
-<p>
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00F0B5?style=flat-square&labelColor=0B1020">
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20DEVELOPMENT-7C8CFF?style=flat-square&labelColor=0B1020">
+<img src="https://img.shields.io/badge/OS-FEDORA%20LINUX-51A2DA?style=flat-square&labelColor=0B1020">
+
+<br><br>
+
+*Building ideas into functional software.*
+
+</div>
+
+---
+
+## `01 — ABOUT ME`
+
+Hi! I'm **Muhammad Nawa Bayhaqi**, an Informatics student interested in software engineering and web development.
+
+Currently focused on building web applications, understanding backend systems, and continuously improving my development skills.
+
+```bash
+$ whoami
+nbyhq
+
+$ current_focus
+Software Engineering
+
+$ mindset
+Learn. Build. Improve.
 ```
-`<img src="https://img.shields.io/badge/STATUS-BUILDING-00F0B5?style=flat-square&labelColor=0B1020" alt="Status: Building">`{=html}
-`<img src="https://img.shields.io/badge/FOCUS-WEB%20ENGINEERING-7C8CFF?style=flat-square&labelColor=0B1020" alt="Focus: Web Engineering">`{=html}
-`<img src="https://img.shields.io/badge/BASED%20IN-INDONESIA-7C8CFF?style=flat-square&labelColor=0B1020" alt="Based in Indonesia">`{=html}
-```{=html}
-</p>
-```
-*Designing, building, and improving software --- one iteration at a
-time.*
-:::
 
-------------------------------------------------------------------------
+## `02 — TECH STACK`
 
-## `01 / PROFILE`
+<div align="center">
 
-Hi, I'm **Muhammad Nawa Bayhaqi** --- an Informatics student with an
-interest in software engineering and web application development.
+### LANGUAGES
 
-I enjoy turning practical problems into useful applications, learning
-how systems work behind the interface, and improving projects through
-consistent iteration.
+<img src="https://skillicons.dev/icons?i=php,js,html,css" />
 
-``` text
-CURRENT MODE  →  Learn / Build / Refine
-INTERESTS     →  Backend · Web Apps · Databases · Software Engineering
-```
+### FRAMEWORKS & TOOLS
 
-## `02 / TECH STACK`
+<img src="https://skillicons.dev/icons?i=laravel,codeigniter,git,github,linux,vite" />
 
-**Languages & runtime**
+### DATABASE
 
-![PHP](https://img.shields.io/badge/PHP-0B1020?style=for-the-badge&logo=php&logoColor=9B9BFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0B1020?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0B1020?style=for-the-badge&logo=css3&logoColor=1572B6)
+<img src="https://skillicons.dev/icons?i=mysql,mariadb" />
 
-**Frameworks & tools**
+</div>
 
-![Laravel](https://img.shields.io/badge/Laravel-0B1020?style=for-the-badge&logo=laravel&logoColor=FF4D4D)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-0B1020?style=for-the-badge&logo=codeigniter&logoColor=EF4223)
-![Git](https://img.shields.io/badge/Git-0B1020?style=for-the-badge&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-0B1020?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Vite](https://img.shields.io/badge/Vite-0B1020?style=for-the-badge&logo=vite&logoColor=9B7BFF)
+## `03 — WHAT I'M WORKING ON`
 
-**Database**
+- Developing web applications using Laravel and PHP.
+- Exploring backend development and database management.
+- Learning software engineering best practices.
+- Improving application architecture and code quality.
+- Exploring enterprise application development.
 
-![MariaDB](https://img.shields.io/badge/MariaDB-0B1020?style=for-the-badge&logo=mariadb&logoColor=C0765A)
-![MySQL](https://img.shields.io/badge/MySQL-0B1020?style=for-the-badge&logo=mysql&logoColor=4479A1)
+## `04 — PROJECTS`
 
-## `03 / CURRENTLY EXPLORING`
+| Project | Description | Technology |
+|---|---|---|
+| **Surat Terpusat** | Internal mail and parcel management system. | Laravel, MySQL |
+| **SpaceHub** | Room reservation management system. | Laravel, MariaDB |
+| **Post Point** | Office package tracking system. | Laravel, MySQL |
 
--   Building and maintaining web applications with Laravel and PHP.
--   Designing reliable database structures and application workflows.
--   Improving backend fundamentals, clean code, and software development
-    practices.
--   Exploring enterprise application development and business process
-    automation.
+## `05 — GITHUB ANALYTICS`
 
-## `04 / SELECTED WORK`
+<div align="center">
 
-  -----------------------------------------------------------------------
-  Project                 Description             Stack
-  ----------------------- ----------------------- -----------------------
-  **Surat Terpusat**      Internal mail and       Laravel · PHP · MySQL
-                          parcel management       
-                          application.            
+<img width="85%" src="https://github-readme-stats.vercel.app/api?username=nbyhq&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=0B1020&text_color=AAB6D3&icon_color=00F0B5&title_color=00F0B5&ring_color=7C8CFF" />
 
-  **SpaceHub**            Room reservation and    Laravel · MariaDB
-                          availability management 
-                          application.            
+<br>
 
-  **Post Point**          Internal office package Laravel · MySQL
-                          and delivery tracking   
-                          application.            
-  -----------------------------------------------------------------------
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbyhq&layout=compact&hide_title=true&hide_border=true&langs_count=6&bg_color=0B1020&text_color=AAB6D3&icon_color=00F0B5&title_color=00F0B5" />
 
-## `05 / GITHUB ACTIVITY`
+</div>
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=nbyhq&show_icons=true&hide_border=true&bg_color=0B1020&title_color=7C8CFF&icon_color=00F0B5&text_color=C9D1D9&ring_color=00F0B5" alt="GitHub stats for nbyhq">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nbyhq&layout=compact&hide_border=true&bg_color=0B1020&title_color=7C8CFF&text_color=C9D1D9" alt="Most used languages">`{=html}
+## `06 — CONTACT`
 
-`<img src="https://github-readme-streak-stats.herokuapp.com/?user=nbyhq&hide_border=true&background=0B1020&ring=00F0B5&fire=7C8CFF&currStreakLabel=00F0B5&sideLabels=C9D1D9&dates=7D8590" alt="GitHub contribution streak">`{=html}
-:::
+<div align="center">
 
-## `06 / CONNECT`
+<a href="mailto:bayhaqinawa@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-bayhaqinawa%40gmail.com-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
-::: {align="center"}
-[![GitHub](https://img.shields.io/badge/GitHub-nbyhq-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nbyhq)
-:::
+<a href="https://www.linkedin.com/in/nbyhq/">
+<img src="https://img.shields.io/badge/LINKEDIN-nbyhq-0B1020?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
 
-------------------------------------------------------------------------
+<a href="https://github.com/nbyhq">
+<img src="https://img.shields.io/badge/GITHUB-nbyhq-0B1020?style=for-the-badge&logo=github&logoColor=00F0B5" />
+</a>
 
-::: {align="center"}
-`KEEP LEARNING.`   `KEEP BUILDING.`   `STAY CURIOUS.`
+</div>
 
-`<sub>`{=html}© nbyhq · Built with curiosity and
-consistency.`</sub>`{=html}
-:::
+---
+
+<div align="center">
+
+### `KEEP LEARNING. KEEP BUILDING.`
+
+<sub>© 2026 nbyhq · Crafted with curiosity.</sub>
+
+</div>
